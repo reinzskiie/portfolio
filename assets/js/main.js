@@ -593,6 +593,21 @@
       if (e.key === 'Escape') closeLightbox();
       else if (e.key === 'ArrowLeft') stepLightbox(-1);
       else if (e.key === 'ArrowRight') stepLightbox(1);
+      else if (e.key === 'Tab') {
+        var focusables = Array.prototype.slice.call(
+          lb.querySelectorAll('a[href]:not([hidden]), button:not([disabled]):not([hidden])')
+        ).filter(function (el) { return el.offsetParent !== null; });
+        if (!focusables.length) return;
+        var first = focusables[0];
+        var last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     });
   }
 
@@ -727,10 +742,11 @@
           return el && el.value ? el.value.trim() : '';
         };
         var body = [
-          'Name:  ' + val('Name'),
-          'Email: ' + val('Email'),
-          'Phone: ' + (val('Phone') || '—'),
-          'Needs: ' + val('Needs'),
+          'Name:    ' + val('Name'),
+          'Email:   ' + val('Email'),
+          'Phone:   ' + (val('Phone') || '—'),
+          'Company: ' + (val('Company') || '—'),
+          'Needs:   ' + val('Needs'),
           '',
           val('Message')
         ].join('\r\n');
