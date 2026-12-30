@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Reynald Rubias — WordPress &amp; GoHighLevel Specialist</title>
+<title>Reynald Rubias — Web Designer, Developer &amp; GoHighLevel Specialist</title>
 <meta name="description" content="I build WordPress websites and GoHighLevel funnels wired to a CRM that captures every lead, follows up automatically, and fills your calendar. 4+ years, based in Surigao City, working US hours.">
 <link rel="canonical" href="https://reynaldrubias.xo.je/">
 
@@ -12,32 +12,39 @@
 <meta property="og:site_name" content="Reynald Rubias">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://reynaldrubias.xo.je/">
-<meta property="og:title" content="Reynald Rubias — WordPress &amp; GoHighLevel Specialist">
+<meta property="og:title" content="Reynald Rubias — Web Designer, Developer &amp; GoHighLevel Specialist">
 <meta property="og:description" content="Websites, funnels, and automations that turn traffic into booked work.">
 <meta property="og:image" content="https://reynaldrubias.xo.je/assets/img/og-cover.webp">
-<!-- Dimensions let the scraper reserve the right space before the image
-     loads, so the card never renders at the wrong aspect ratio. -->
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Reynald Rubias — your website should book work, not just look good.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#08090B">
+<meta name="theme-color" content="#0B0B0D">
 
-<!-- SVG scales to any density; the .ico covers older browsers and the
-     apple-touch-icon is what iOS uses when the site is saved to a home
-     screen. Without these a browser tab shows a blank default page icon. -->
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" href="/assets/aistudio/icon-512_0dc736f1.png" type="image/png" sizes="512x512">
+<link rel="apple-touch-icon" href="/assets/aistudio/apple-touch-icon_d23b4602.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&display=swap">
-<!-- ?v= is a cache buster. Static hosts commonly serve CSS with a long
-     max-age and no ETag, so an edited stylesheet can keep rendering from
-     the browser's disk cache for hours. Bump the number whenever you
-     change style.css or main.js and every visitor gets the new file. -->
-<link rel="stylesheet" href="assets/css/style.css?v=13">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=20">
+<script>
+(function(){
+  try{
+    var s = localStorage.getItem('rr-theme');
+    var t = (s === 'light' || s === 'dark')
+      ? s
+      : (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    document.documentElement.setAttribute('data-theme', t);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if(m) m.setAttribute('content', t === 'light' ? '#F6F3EC' : '#0B0B0D');
+  }catch(e){
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }
+})();
+</script>
 
 <script type="application/ld+json">
 {
@@ -54,665 +61,927 @@
   "founder": {
     "@type": "Person",
     "name": "Reynald Rubias",
-    "jobTitle": "WordPress & GoHighLevel Specialist",
+    "jobTitle": "Web Designer, Developer & GoHighLevel Specialist",
     "sameAs": [
       "https://www.linkedin.com/in/reynald-rubias/",
       "https://www.facebook.com/reinzskiie/"
     ]
   },
-  "knowsAbout": ["WordPress","GoHighLevel","Elementor","Divi","Beaver Builder","Oxygen","Marketing automation","CRM","Landing pages","Sales funnels","Website performance","SEO"]
+  "knowsAbout": ["WordPress","GoHighLevel","Elementor","Divi","Beaver Builder","Oxygen","WooCommerce","UI/UX design","Responsive web design","HTML","CSS","JavaScript","Website maintenance","Marketing automation","AI automation","CRM","Landing pages","Sales funnels","Git","GitHub","Website performance","SEO"]
 }
 </script>
 </head>
 
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
 
-<!-- ══════════ HEADER ══════════ -->
+<!-- ══════════ MASTHEAD HEADER ══════════ -->
 <header class="head" id="siteHead">
   <div class="wrap head__in">
-    <a class="mark" href="#top" aria-label="Reynald Rubias, home">
-      <span class="mark__glyph" aria-hidden="true">R</span>
-      <span class="mark__name">Reynald&nbsp;Rubias</span>
-    </a>
+    <a class="mark" href="#top" aria-label="Reynald Rubias, home">Reynald Rubias</a>
 
     <nav class="nav" id="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#archive">Archive</a>
       <a href="#services">Services</a>
       <a href="#process">Process</a>
-      <a href="#work">Work</a>
-      <a href="#skills">Skills</a>
       <a href="#about">About</a>
-      <a href="#faq">FAQ</a>
     </nav>
 
     <div class="head__end">
-      <a class="btn btn--light btn--sm" href="#contact">Start a project</a>
+      <button class="theme-btn" id="themeToggle" type="button" aria-label="Switch to light mode" aria-pressed="false" title="Switch theme">
+        <svg class="theme-btn__icon theme-btn__icon--moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="theme-btn__icon theme-btn__icon--sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.2"/>
+          <path d="M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+        </svg>
+      </button>
+      <a class="btn btn--amber btn--sm" href="#contact">Start a project</a>
       <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
-        <span aria-hidden="true"></span><span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
+        <span aria-hidden="true"></span>
       </button>
     </div>
   </div>
+  <div class="head__progress" id="scrollProgress" aria-hidden="true"></div>
 </header>
 
 <main id="main">
 
-<!-- ══════════ HERO ══════════ -->
+<!-- ══════════ HERO POSTER SPREAD ══════════ -->
 <section class="hero" id="top">
-  <div class="hero__aura" aria-hidden="true"></div>
+  <div class="wrap">
 
-  <div class="wrap hero__in">
+    <div class="hero__top">
+      <p class="hero__eyebrow">Web Designer · Developer · GoHighLevel Specialist</p>
+      <p class="hero__loc">Surigao City, PH · Overlaps US Eastern &amp; Central</p>
+    </div>
 
-    <div class="hero__copy">
-      <p class="pill"><span class="pill__dot" aria-hidden="true"></span>Available for new projects</p>
+    <div class="hero__grid">
 
-      <h1 class="hero__h1">Your website should
-        <em>book work</em>,
-        not just look good.</h1>
+      <div class="hero__main">
+        <h1 class="hero__h1">
+          Your website should <em>book work</em>, not just look good.
+        </h1>
 
-      <p class="lead">I build websites and the systems behind them — funnels, CRM, and automated follow-up that turn enquiries into booked calls and customers.</p>
+        <div class="hero__bottom-copy">
+          <p class="hero__lead">
+            I design and build WordPress websites and the GoHighLevel systems behind them — funnels, CRM pipelines, and automated follow-up that turn enquiries into booked calls and customers.
+          </p>
 
-      <div class="hero__cta">
-        <a class="btn btn--light" href="#contact">Start a project<span class="btn__arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="#work">See the work</a>
+          <div class="hero__cta">
+            <a class="btn btn--amber" href="#contact">Start a project <span class="btn__arrow" aria-hidden="true">→</span></a>
+            <a class="hero__link" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
       </div>
 
-      <dl class="stats">
-        <div class="stat">
-          <dt class="stat__k">4<span>+</span></dt>
-          <dd class="stat__v">Years building sites &amp; systems</dd>
+      <figure class="hero__plate">
+        <div class="matte matte--portrait">
+          <div class="hero__frame" data-fallback-title="Reynald Rubias" data-fallback-meta="Portrait · Surigao City, PH">
+            <img class="hero__portrait" src="./assets/enhanced/reynald-cutout.webp"
+                 alt="Reynald Rubias, Web Designer, Developer, and GoHighLevel Specialist"
+                 width="914" height="1562" fetchpriority="high" decoding="async">
+          </div>
         </div>
-        <div class="stat">
-         <dt class="stat__k">50<span>+</span></dt>
-          <dd class="stat__v">Websites & projects delivered</dd>
-        </div>
-        <div class="stat">
-          <dt class="stat__k">1<span>d</span></dt>
-          <dd class="stat__v">Typical reply time</dd>
-        </div>
-      </dl>
+        <figcaption class="hero__caption">
+          <span>Available for new projects</span>
+          <span>UTC+8 · Direct</span>
+        </figcaption>
+      </figure>
+
     </div>
 
-    <!-- ── Portrait stage ── -->
-    <div class="stage">
-      <div class="stage__panel">
-        <span class="stage__spot" aria-hidden="true"></span>
-        <span class="stage__pool" aria-hidden="true"></span>
-        <img class="stage__me" src="assets/img/reynald-cutout.webp"
-             alt="Reynald Rubias, WordPress and GoHighLevel specialist"
-             width="609" height="1041" fetchpriority="high" decoding="async">
+    <dl class="hero__stats" aria-label="Experience and delivery highlights">
+      <div>
+        <dt class="hero__stat-k">4<span>+</span></dt>
+        <dd class="hero__stat-v">Years building sites &amp; marketing systems</dd>
       </div>
+      <div>
+        <dt class="hero__stat-k">50<span>+</span></dt>
+        <dd class="hero__stat-v">Websites, funnels &amp; projects delivered</dd>
+      </div>
+      <div>
+        <dt class="hero__stat-k">1<span>d</span></dt>
+        <dd class="hero__stat-v">Typical reply time · Direct communication</dd>
+      </div>
+    </dl>
 
-      <p class="stage__chip">
-        <span class="stage__chipK">Surigao City, PH</span>
-        <span class="stage__chipV">Overlaps US hours · UTC+8</span>
-      </p>
+  </div>
+</section>
+
+<!-- ══════════ DISCIPLINES MARQUEE RIBBON ══════════ -->
+<section class="ribbon" aria-label="Core platforms and disciplines">
+  <div class="ribbon__track">
+    <div class="ribbon__group">
+      <span>WordPress</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>Elementor &amp; Divi</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>WooCommerce</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>Responsive UI/UX</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>HTML &amp; CSS</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>GoHighLevel CRM</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>AI Automation</span><i class="ribbon__sep" aria-hidden="true">·</i>
+      <span>Git &amp; GitHub</span><i class="ribbon__sep" aria-hidden="true">·</i>
     </div>
-
-  </div>
-</section>
-
-<!-- ══════════ STACK STRIP ══════════ -->
-<section class="strip" aria-label="Tools I build with">
-  <div class="wrap strip__in">
-    <p class="strip__label">Built with</p>
-    <ul class="strip__list">
-      <li>WordPress</li><li>GoHighLevel</li><li>Elementor</li><li>Divi</li>
-      <li>Beaver Builder</li><li>Oxygen</li><li>HTML / CSS / JS</li>
-    </ul>
-  </div>
-</section>
-
-<!-- ══════════ SYSTEM FLOW ══════════ -->
-<section class="band" aria-labelledby="flowH">
-  <div class="wrap">
-    <div class="panel flow">
-      <header class="flow__head">
-        <h2 class="flow__h" id="flowH">The path a lead takes once I've built it</h2>
-        <p class="flow__sub">Five steps, no gaps. This is the difference between a website and a
-          system that earns.</p>
-      </header>
-
-      <ol class="flow__list">
-        <li class="flow__node">
-          <p class="flow__tag">01 — Entry</p>
-          <p class="flow__name">Someone lands on your page</p>
-        </li>
-        <li class="flow__node">
-          <p class="flow__tag">02 — Capture</p>
-          <p class="flow__name">Form, call, or chat, one click away</p>
-        </li>
-        <li class="flow__node">
-          <p class="flow__tag">03 — Store</p>
-          <p class="flow__name">Lead drops into your CRM, tagged</p>
-        </li>
-        <li class="flow__node">
-          <p class="flow__tag">04 — Follow up</p>
-          <p class="flow__name">Email and SMS sequence fires</p>
-        </li>
-        <li class="flow__node flow__node--end">
-          <p class="flow__tag">05 — Outcome</p>
-          <p class="flow__name">Booked call on your calendar</p>
-        </li>
-      </ol>
+    <div class="ribbon__group" aria-hidden="true">
+      <span>WordPress</span><i class="ribbon__sep">·</i>
+      <span>Elementor &amp; Divi</span><i class="ribbon__sep">·</i>
+      <span>WooCommerce</span><i class="ribbon__sep">·</i>
+      <span>Responsive UI/UX</span><i class="ribbon__sep">·</i>
+      <span>HTML &amp; CSS</span><i class="ribbon__sep">·</i>
+      <span>GoHighLevel CRM</span><i class="ribbon__sep">·</i>
+      <span>AI Automation</span><i class="ribbon__sep">·</i>
+      <span>Git &amp; GitHub</span><i class="ribbon__sep">·</i>
     </div>
   </div>
 </section>
 
-<!-- ══════════ SERVICES ══════════ -->
-<section class="band" id="services">
+<!-- ══════════ FEATURED WORK — CASE STUDY SPREADS ══════════ -->
+<section class="band" id="work">
   <div class="wrap">
-    <header class="sec">
-      <p class="eyebrow">Services</p>
-      <h2 class="sec__h">Websites, funnels, and automation built to turn enquiries into business.</h2>
-      <p class="sec__sub">Take one piece or build the complete system. Every project starts with the same question:
 
-Where are opportunities getting lost?</p>
+    <header class="head-block">
+      <div class="head-block__meta">
+        <p class="kicker">01 · Selected Work</p>
+      </div>
+      <div class="head-block__main">
+        <h2 class="h2">Websites, funnels, and systems built for <em>real businesses</em>.</h2>
+        <p class="sub">Eight flagship builds presented at scale — automotive listings, carpentry &amp; cabinetmaking, local service trades, e-commerce fitness, financial services, senior care, and appointment funnels.</p>
+      </div>
     </header>
 
-    <div class="bento">
+    <div class="showcase">
 
-      <article class="card card--wide">
-        <div class="card__body">
-          <p class="card__kicker">WordPress</p>
-          <h3 class="card__h">Websites built to turn visitors into enquiries.</h3>
-          <p class="card__p">Fast, responsive WordPress websites built around your business goals — with clear messaging,
-               strong calls to action, and a smooth experience on every device.</p>
-          <ul class="ticks">
-            <li>Custom design, built mobile-first</li>
-            <li>Speed and Core Web Vitals pass</li>
-            <li>On-page SEO and schema in place</li>
-          </ul>
-          <a class="card__link" href="#contact">Scope a build<span aria-hidden="true">→</span></a>
-        </div>
-
-        <div class="viz viz--browser" aria-hidden="true">
-          <div class="viz__chrome"><i></i><i></i><i></i><span></span></div>
-          <div class="viz__page">
-            <div class="viz__hero"></div>
-            <div class="viz__row"><span></span><span></span></div>
-            <div class="viz__row"><span></span><span></span><span></span></div>
+      <!-- ── 01: Nordkyst Biler — Featured live website (8 / 4) ── -->
+      <article class="case case--wide">
+        <div class="case__split">
+          <button class="case__media-btn js-open-project" type="button" data-project-id="01" aria-label="Inspect full-page screenshot of Nordkyst Biler">
+            <div class="matte">
+              <div class="case__media" data-fallback-title="Nordkyst Biler" data-fallback-meta="01 · Automotive Website">
+                <img src="./assets/enhanced/nordkyst-preview.webp" alt="Nordkyst Biler Danish automotive website featuring vehicle search filters, featured car listings, Trustpilot reviews, and a trade-in contact form" width="1440" height="1080" loading="lazy" decoding="async">
+              </div>
+              <div class="matte__bar" aria-hidden="true">
+                <span>Plate 01 · Live Website</span>
+                <span>WordPress · Automotive</span>
+              </div>
+            </div>
+          </button>
+          <div class="case__body">
+            <span class="case__num">01</span>
+            <p class="case__cat">WordPress · Automotive Website</p>
+            <h3 class="case__h">Nordkyst Biler</h3>
+            <p class="case__p">An automotive website featuring vehicle listings, custom vehicle information fields, filtering functionality, and contact forms.</p>
+            <ul class="case__tags" aria-label="Technologies and skills">
+              <li>WordPress</li>
+              <li>Custom Post Types</li>
+              <li>Advanced Custom Fields (ACF)</li>
+              <li>Vehicle Filtering</li>
+              <li>Responsive Web Design</li>
+            </ul>
+            <div class="case__actions">
+              <a class="btn btn--amber btn--sm" href="https://www.nordkystbiler.dk/" target="_blank" rel="noopener noreferrer">Visit live site <span aria-hidden="true">↗</span></a>
+              <button class="case__cta case__cta--btn js-open-project" type="button" data-project-id="01">Inspect full page <span aria-hidden="true">↗</span></button>
+            </div>
           </div>
         </div>
       </article>
 
-      <article class="card">
-        <div class="card__body">
-          <p class="card__kicker">GoHighLevel</p>
-          <h3 class="card__h">Funnels built around one goal.</h3>
-          <p class="card__p">Landing pages and multi-step funnels designed to capture 
-               leads and move them toward a conversation, appointment, or sale.</p>
-          <ul class="ticks">
-            <li>Offer pages, opt-ins, booking flows</li>
-            <li>Calendars wired to your availability</li>
-            <li>Tracking so you know what converts</li>
-          </ul>
-          <a class="card__link" href="#contact">Plan a funnel<span aria-hidden="true">→</span></a>
+      <!-- ── 02: Woodfella — Reversed featured live website (4 / 8) ── -->
+      <article class="case case--wide case--reverse">
+        <div class="case__split">
+          <button class="case__media-btn js-open-project" type="button" data-project-id="02" aria-label="Inspect full-page screenshot of Woodfella">
+            <div class="matte">
+              <div class="case__media" data-fallback-title="Woodfella" data-fallback-meta="02 · Carpentry &amp; Cabinetmaking">
+                <img src="./assets/enhanced/woodfella-preview.webp" alt="Woodfella Copenhagen carpentry and cabinetmaking website showcasing custom oak furniture, services, and customer inquiry form" width="1440" height="1080" loading="lazy" decoding="async">
+              </div>
+              <div class="matte__bar" aria-hidden="true">
+                <span>Plate 02 · Live Website</span>
+                <span>WordPress · Carpentry</span>
+              </div>
+            </div>
+          </button>
+          <div class="case__body">
+            <span class="case__num">02</span>
+            <p class="case__cat">WordPress · Carpentry &amp; Cabinetmaking Website</p>
+            <h3 class="case__h">Woodfella</h3>
+            <p class="case__p">A professional website for a Copenhagen-based carpentry and cabinetmaking business, showcasing its services, completed work, and customer inquiry options.</p>
+            <ul class="case__tags" aria-label="Technologies and skills">
+              <li>WordPress</li>
+              <li>Website Development</li>
+              <li>Responsive Web Design</li>
+              <li>Website Design</li>
+            </ul>
+            <div class="case__actions">
+              <a class="btn btn--amber btn--sm" href="https://woodfella.dk/" target="_blank" rel="noopener noreferrer">Visit live site <span aria-hidden="true">↗</span></a>
+              <button class="case__cta case__cta--btn js-open-project" type="button" data-project-id="02">Inspect full page <span aria-hidden="true">↗</span></button>
+            </div>
+          </div>
         </div>
       </article>
 
-      <article class="card">
-        <div class="card__body">
-          <p class="card__kicker">Optimization</p>
-          <h3 class="card__h">Fix the site you already have</h3>
-          <p class="card__p">Sometimes you don't need a rebuild. You need the slow pages fixed, the
-            mobile layout repaired, and the leaks closed.</p>
-          <ul class="ticks">
-            <li>Load-speed and image overhaul</li>
-            <li>Mobile and accessibility repairs</li>
-            <li>Conversion audit with a fix list</li>
-          </ul>
-          <a class="card__link" href="#contact">Request an audit<span aria-hidden="true">→</span></a>
-        </div>
+      <!-- ── 03: Full-width monumental feature (8 / 4) ── -->
+      <article class="case case--wide">
+        <button class="case__btn js-open-project" type="button" data-project-id="03">
+          <div class="matte">
+            <div class="case__media" data-fallback-title="Jacksonville Roofing Contractor" data-fallback-meta="03 · WordPress">
+              <img src="./assets/enhanced/work-01-preview.webp" alt="Homepage for a Jacksonville roofing company with a free inspection call to action" width="1199" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="matte__bar" aria-hidden="true">
+              <span>Plate 03</span>
+              <span>WordPress</span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__num">03</span>
+            <p class="case__cat">WordPress · Local Service Trade</p>
+            <h3 class="case__h">Jacksonville Roofing Contractor</h3>
+            <p class="case__p">A conversion-focused website for a storm-damage roofing company, with a free inspection offer and click-to-call experience designed for every device.</p>
+            <span class="case__cta">Inspect case plate <span aria-hidden="true">↗</span></span>
+          </div>
+        </button>
       </article>
 
-      <article class="card card--wide card--flip">
-        <div class="card__body">
-          <p class="card__kicker">Automation</p>
-          <h3 class="card__h">Follow-up that happens without you</h3>
-          <p class="card__p">Workflows that reply in seconds, chase the ones who go quiet, and keep
-            your pipeline moving while you're out on a job.</p>
-          <ul class="ticks">
-            <li>Email and SMS sequences</li>
-            <li>Pipeline stages and lead tagging</li>
-            <li>Missed-call text-back and reminders</li>
-          </ul>
-          <a class="card__link" href="#contact">Map your workflow<span aria-hidden="true">→</span></a>
-        </div>
+      <!-- ── 04 & 05: Asymmetric offset pair (7 / 5) ── -->
+      <div class="case-row case-row--7-5">
+        <article class="case case--tall">
+          <button class="case__btn js-open-project" type="button" data-project-id="04">
+            <div class="matte">
+              <div class="case__media" data-fallback-title="24/7 Lead Machine" data-fallback-meta="04 · Funnel">
+                <img src="./assets/enhanced/work-02-preview.webp" alt="Landing page offering a 24/7 lead capture system for local businesses" width="1199" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="matte__bar" aria-hidden="true">
+                <span>Plate 04</span>
+                <span>Funnel</span>
+              </div>
+            </div>
+            <div class="case__body">
+              <div class="case__meta-line">
+                <span class="case__num case__num--sm">04</span>
+                <p class="case__cat">Funnel · CRM Booking</p>
+              </div>
+              <h3 class="case__h">24/7 Lead Machine</h3>
+              <p class="case__p">A focused opt-in funnel with a product walkthrough and booking calendar connected directly to the CRM.</p>
+              <span class="case__cta">Inspect case plate <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
 
-        <div class="viz viz--graph" aria-hidden="true">
-          <!-- viewBox units are 1:1 with the node offsets below (16 units = 1rem),
-               so wires and nodes stay aligned at any zoom level. -->
-          <svg class="viz__wires" viewBox="0 0 256 272" fill="none" stroke="currentColor" stroke-width="1.5">
-            <path d="M44 28 V97"/>
-            <path d="M44 125 V148"/>
-            <path d="M44 148 H184"/>
-            <path d="M44 148 V166"/>
-            <path d="M184 148 V166"/>
-            <path d="M44 194 V216 H184"/>
-            <path d="M184 194 V232"/>
-          </svg>
-          <span class="viz__node viz__node--a">New lead</span>
-          <span class="viz__node viz__node--b">Wait 5 min</span>
-          <span class="viz__node viz__node--c">Send SMS</span>
-          <span class="viz__node viz__node--d">Send email</span>
-          <span class="viz__node viz__node--e">Booked</span>
-        </div>
+        <article class="case case--offset">
+          <button class="case__btn js-open-project" type="button" data-project-id="05">
+            <div class="matte">
+              <div class="case__media" data-fallback-title="Peak Performance" data-fallback-meta="05 · WordPress">
+                <img src="./assets/enhanced/work-03-preview.webp" alt="Dark high-contrast website for the Peak Performance fitness brand" width="1200" height="900" loading="lazy" decoding="async">
+              </div>
+              <div class="matte__bar" aria-hidden="true">
+                <span>Plate 05</span>
+                <span>WordPress</span>
+              </div>
+            </div>
+            <div class="case__body">
+              <div class="case__meta-line">
+                <span class="case__num case__num--sm">05</span>
+                <p class="case__cat">WordPress · Fitness Brand</p>
+              </div>
+              <h3 class="case__h">Peak Performance</h3>
+              <p class="case__p">A high-contrast fitness brand website featuring product collections, featured stacks, and product filtering.</p>
+              <span class="case__cta">Inspect case plate <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
+      </div>
+
+      <!-- ── 06: Reversed horizontal feature (4 / 8) ── -->
+      <article class="case case--wide case--reverse">
+        <button class="case__btn js-open-project" type="button" data-project-id="06">
+          <div class="matte">
+            <div class="case__media" data-fallback-title="Mortgage Brokers Co." data-fallback-meta="06 · WordPress">
+              <img src="./assets/enhanced/work-04-preview.webp" alt="Website for Mortgage Brokers Co. with booking and rate calculator navigation" width="970" height="726" loading="lazy" decoding="async">
+            </div>
+            <div class="matte__bar" aria-hidden="true">
+              <span>Plate 06</span>
+              <span>WordPress</span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__num">06</span>
+            <p class="case__cat">WordPress · Financial Services</p>
+            <h3 class="case__h">Mortgage Brokers Co.</h3>
+            <p class="case__p">A business-focused website with rate calculators and appointment booking positioned prominently to help prospects take the next step.</p>
+            <span class="case__cta">Inspect case plate <span aria-hidden="true">↗</span></span>
+          </div>
+        </button>
       </article>
+
+      <!-- ── 07 & 08: Staggered pair (5 / 7) ── -->
+      <div class="case-row case-row--5-7">
+        <article class="case case--offset">
+          <button class="case__btn js-open-project" type="button" data-project-id="07">
+            <div class="matte">
+              <div class="case__media" data-fallback-title="The Senior Source" data-fallback-meta="07 · WordPress">
+                <img src="./assets/enhanced/work-05-preview.webp" alt="The Senior Source website serving families in the Permian Basin" width="936" height="702" loading="lazy" decoding="async">
+              </div>
+              <div class="matte__bar" aria-hidden="true">
+                <span>Plate 07</span>
+                <span>WordPress</span>
+              </div>
+            </div>
+            <div class="case__body">
+              <div class="case__meta-line">
+                <span class="case__num case__num--sm">07</span>
+                <p class="case__cat">WordPress · Care Directory</p>
+              </div>
+              <h3 class="case__h">The Senior Source</h3>
+              <p class="case__p">A senior-care directory serving families in the Permian Basin, designed around clear navigation, warm visuals, and high readability.</p>
+              <span class="case__cta">Inspect case plate <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
+
+        <article class="case case--tall">
+          <button class="case__btn js-open-project" type="button" data-project-id="08">
+            <div class="matte">
+              <div class="case__media" data-fallback-title="AZ Hair Port Barbershop" data-fallback-meta="08 · Funnel">
+                <img src="./assets/enhanced/work-06-preview.webp" alt="AZ Hair Port barbershop landing page with a bold headline and booking button" width="1200" height="899" loading="lazy" decoding="async">
+              </div>
+              <div class="matte__bar" aria-hidden="true">
+                <span>Plate 08</span>
+                <span>Funnel</span>
+              </div>
+            </div>
+            <div class="case__body">
+              <div class="case__meta-line">
+                <span class="case__num case__num--sm">08</span>
+                <p class="case__cat">Funnel · Appointment Booking</p>
+              </div>
+              <h3 class="case__h">AZ Hair Port Barbershop</h3>
+              <p class="case__p">A focused landing page built around one goal: getting more appointments on the calendar.</p>
+              <span class="case__cta">Inspect case plate <span aria-hidden="true">↗</span></span>
+            </div>
+          </button>
+        </article>
+      </div>
 
     </div>
   </div>
 </section>
 
-<!-- ══════════ PROCESS ══════════ -->
-<section class="band" id="process">
+<!-- ══════════ COMPLETE PROJECT ARCHIVE (ALL 21) ══════════ -->
+<section class="band band--alt" id="archive">
   <div class="wrap">
-    <header class="sec">
-      <p class="eyebrow">Process</p>
-      <h2 class="sec__h">How a project actually runs</h2>
-      <p class="sec__sub">No mystery, no radio silence. You always know what stage we're at and what
-        I need from you next.</p>
+
+    <header class="head-block head-block--compact">
+      <div class="head-block__meta">
+        <p class="kicker">02 · Full Archive</p>
+      </div>
+      <div class="head-block__main">
+        <h2 class="h2">Complete project <em>index</em>.</h2>
+        <p class="sub">Browse all 21 shipped websites, funnels, and GoHighLevel workflow automations. Hover or focus any row to preview, or switch to plate view.</p>
+      </div>
     </header>
 
-    <ol class="steps">
-      <li class="step">
-        <p class="step__n">01</p>
-        <h3 class="step__h">Discovery call</h3>
-        <p class="step__p">Thirty minutes on what your business sells, who buys it, and what one new
-          customer is worth. That number decides how much site you actually need.</p>
-        <p class="step__meta"><span>You bring</span> goals and any existing assets</p>
+    <div class="archive-bar">
+      <div class="filters" role="group" aria-label="Filter projects by category">
+        <button class="filter is-on" type="button" data-filter="all" aria-pressed="true">All <span class="filter__n" data-count-for="all">21</span></button>
+        <button class="filter" type="button" data-filter="wordpress" aria-pressed="false">WordPress <span class="filter__n" data-count-for="wordpress">9</span></button>
+        <button class="filter" type="button" data-filter="funnel" aria-pressed="false">Funnels <span class="filter__n" data-count-for="funnel">4</span></button>
+        <button class="filter" type="button" data-filter="automation" aria-pressed="false">Automation <span class="filter__n" data-count-for="automation">8</span></button>
+      </div>
+
+      <div class="archive-bar__right">
+        <p class="archive-count" id="archiveCountVis" aria-hidden="true">Showing 21 of 21</p>
+        <div class="view-toggle" role="group" aria-label="Archive layout view">
+          <button class="view-btn is-on" type="button" data-view="index" aria-pressed="true">Index</button>
+          <button class="view-btn" type="button" data-view="plates" aria-pressed="false">Plates</button>
+        </div>
+      </div>
+    </div>
+
+    <p class="sr" id="archiveStatus" role="status" aria-live="polite"></p>
+
+    <!-- Index + Sticky Preview split (default view) -->
+    <div class="archive-split" id="archiveIndexView">
+      <ol class="archive-list" id="archiveList">
+
+        <li class="arch-row is-active" data-cat="wordpress" data-id="01" data-src="./assets/enhanced/nordkyst-full.webp" data-preview-src="./assets/enhanced/nordkyst-preview.webp" data-alt="Nordkyst Biler Danish automotive website featuring vehicle search filters, featured car listings, Trustpilot reviews, and a trade-in contact form" data-cat-label="WordPress" data-title="Nordkyst Biler" data-desc="An automotive website featuring vehicle listings, custom vehicle information fields, filtering functionality, and contact forms." data-url="https://www.nordkystbiler.dk/" data-tags="WordPress|Custom Post Types|Advanced Custom Fields (ACF)|Vehicle Filtering|Responsive Web Design" data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">01</span>
+            <span class="arch-row__title">Nordkyst Biler</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="02" data-src="./assets/enhanced/woodfella-full.webp" data-preview-src="./assets/enhanced/woodfella-preview.webp" data-alt="Woodfella Copenhagen carpentry and cabinetmaking website showcasing custom oak furniture, services, and customer inquiry form" data-cat-label="WordPress" data-title="Woodfella" data-desc="A professional website for a Copenhagen-based carpentry and cabinetmaking business, showcasing its services, completed work, and customer inquiry options." data-url="https://woodfella.dk/" data-tags="WordPress|Website Development|Responsive Web Design|Website Design" data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">02</span>
+            <span class="arch-row__title">Woodfella</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="03" data-src="./assets/enhanced/work-01-full.webp" data-preview-src="./assets/enhanced/work-01-preview.webp" data-alt="Homepage for a Jacksonville roofing company with a free inspection call to action" data-cat-label="WordPress" data-title="Jacksonville Roofing Contractor" data-desc="A conversion-focused website for a storm-damage roofing company, with a free inspection offer and click-to-call experience designed for every device." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">03</span>
+            <span class="arch-row__title">Jacksonville Roofing Contractor</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="funnel" data-id="04" data-src="./assets/enhanced/work-02-full.webp" data-preview-src="./assets/enhanced/work-02-preview.webp" data-alt="Landing page offering a 24/7 lead capture system for local businesses" data-cat-label="Funnel" data-title="24/7 Lead Machine" data-desc="A focused opt-in funnel with a product walkthrough and booking calendar connected to the CRM." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">04</span>
+            <span class="arch-row__title">24/7 Lead Machine</span>
+            <span class="arch-row__cat">Funnel</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="05" data-src="./assets/enhanced/work-03-full.webp" data-preview-src="./assets/enhanced/work-03-preview.webp" data-alt="Dark high-contrast website for the Peak Performance fitness brand" data-cat-label="WordPress" data-title="Peak Performance" data-desc="A high-contrast fitness brand website featuring product collections, featured stacks, and product filtering." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">05</span>
+            <span class="arch-row__title">Peak Performance</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="06" data-src="./assets/enhanced/work-04-full.webp" data-preview-src="./assets/enhanced/work-04-preview.webp" data-alt="Website for Mortgage Brokers Co. with booking and rate calculator navigation" data-cat-label="WordPress" data-title="Mortgage Brokers Co." data-desc="A business-focused website with rate calculators and appointment booking positioned prominently to help prospects take the next step." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">06</span>
+            <span class="arch-row__title">Mortgage Brokers Co.</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="07" data-src="./assets/enhanced/work-05-full.webp" data-preview-src="./assets/enhanced/work-05-preview.webp" data-alt="The Senior Source website serving families in the Permian Basin" data-cat-label="WordPress" data-title="The Senior Source" data-desc="A senior-care directory serving families in the Permian Basin, designed around clear navigation, warm visuals, and high readability." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">07</span>
+            <span class="arch-row__title">The Senior Source</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="funnel" data-id="08" data-src="./assets/enhanced/work-06-full.webp" data-preview-src="./assets/enhanced/work-06-preview.webp" data-alt="AZ Hair Port barbershop landing page with a bold headline and booking button" data-cat-label="Funnel" data-title="AZ Hair Port Barbershop" data-desc="A focused landing page built around one goal: getting more appointments on the calendar." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">08</span>
+            <span class="arch-row__title">AZ Hair Port Barbershop</span>
+            <span class="arch-row__cat">Funnel</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="09" data-src="./assets/enhanced/work-10-full.webp" data-preview-src="./assets/enhanced/work-10-preview.webp" data-alt="American HVAC website with an emergency service banner" data-cat-label="WordPress" data-title="American HVAC" data-desc="Emergency-service banner and same-day booking for AC and heating failures." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">09</span>
+            <span class="arch-row__title">American HVAC</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="10" data-src="./assets/enhanced/work-11-full.webp" data-preview-src="./assets/enhanced/work-11-preview.webp" data-alt="Metro Plumbers website with a 24/7 emergency call to action" data-cat-label="WordPress" data-title="Metro Plumbers" data-desc="Built to convert at 2am — the phone number is the loudest thing on the page." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">10</span>
+            <span class="arch-row__title">Metro Plumbers</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="wordpress" data-id="11" data-src="./assets/enhanced/work-12.webp" data-alt="Asbestos Removal Melbourne website with an inline quote request form" data-cat-label="WordPress" data-title="Asbestos Removal Melbourne" data-desc="Licensed-trade site with the quote form embedded in the hero, not buried on a contact page.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">11</span>
+            <span class="arch-row__title">Asbestos Removal Melbourne</span>
+            <span class="arch-row__cat">WordPress</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="funnel" data-id="12" data-src="./assets/enhanced/work-13-full.webp" data-preview-src="./assets/enhanced/work-13-preview.webp" data-alt="Lead magnet page offering a free senior services guide for Permian Basin families" data-cat-label="Funnel" data-title="Senior Services Guide" data-desc="Lead magnet funnel — download the guide, enter the nurture sequence automatically." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">12</span>
+            <span class="arch-row__title">Senior Services Guide</span>
+            <span class="arch-row__cat">Funnel</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="funnel" data-id="13" data-src="./assets/enhanced/work-14-full.webp" data-preview-src="./assets/enhanced/work-14-preview.webp" data-alt="Skull SEO agency landing page headlined Dominate Google, Generate More Leads" data-cat-label="Funnel" data-title="Skull SEO" data-desc="Agency offer page with a free SEO audit as the entry point to the pipeline." data-fullpage="true">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">13</span>
+            <span class="arch-row__title">Skull SEO</span>
+            <span class="arch-row__cat">Funnel</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="14" data-src="./assets/enhanced/work-18.webp" data-alt="GoHighLevel workflow canvas for a hot lead alert system" data-cat-label="Automation" data-title="Hot Lead Alert System" data-desc="Tags a lead as priority and pings the owner instantly. Speed to lead is the whole game.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">14</span>
+            <span class="arch-row__title">Hot Lead Alert System</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="15" data-src="./assets/enhanced/work-15.webp" data-alt="GoHighLevel workflow canvas for a 72 hour reactivation campaign" data-cat-label="Automation" data-title="72-Hour Reactivation" data-desc="Wakes up a cold list on a timed sequence. Revenue from contacts you already paid for.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">15</span>
+            <span class="arch-row__title">72-Hour Reactivation</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="16" data-src="./assets/enhanced/work-17.webp" data-alt="GoHighLevel workflow canvas for a lead segmentation engine" data-cat-label="Automation" data-title="Segmentation Engine" data-desc="Sorts contacts by behavior so nobody gets a message meant for someone else.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">16</span>
+            <span class="arch-row__title">Segmentation Engine</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="17" data-src="./assets/enhanced/work-09.webp" data-alt="GoHighLevel workflow canvas for an engagement tracker automation" data-cat-label="Automation" data-title="Engagement Tracker" data-desc="Watches for email and SMS replies, then branches the follow-up accordingly.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">17</span>
+            <span class="arch-row__title">Engagement Tracker</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="18" data-src="./assets/enhanced/work-16.webp" data-alt="GoHighLevel workflow canvas for a multiple engagement detector" data-cat-label="Automation" data-title="Multi-Signal Engagement Detector" data-desc="Catches replies, clicks, and opens across channels and scores the lead on the way through.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">18</span>
+            <span class="arch-row__title">Multi-Signal Engagement Detector</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="19" data-src="./assets/enhanced/work-07.webp" data-alt="GoHighLevel workflow canvas for a credit card recommendation task assignment" data-cat-label="Automation" data-title="Task Assignment Routing" data-desc="Survey answers route the lead to the right offer and assign the task to the right person.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">19</span>
+            <span class="arch-row__title">Task Assignment Routing</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="20" data-src="./assets/enhanced/work-08.webp" data-alt="GoHighLevel workflow canvas for a funnel submission tagging automation" data-cat-label="Automation" data-title="Funnel Submission Tagging" data-desc="Every form and survey submission lands in the CRM already tagged and stage-assigned.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">20</span>
+            <span class="arch-row__title">Funnel Submission Tagging</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+        <li class="arch-row" data-cat="automation" data-id="21" data-src="./assets/enhanced/work-19.webp" data-alt="GoHighLevel workflow canvas for a daily priority call list automation scheduled at 08:00" data-cat-label="Automation" data-title="Daily Priority Call List" data-desc="Runs every morning at 08:00, looks up active priority opportunities, and sends the team an internal notification list.">
+          <button class="arch-row__btn" type="button">
+            <span class="arch-row__num">21</span>
+            <span class="arch-row__title">Daily Priority Call List</span>
+            <span class="arch-row__cat">Automation</span>
+            <span class="arch-row__arrow" aria-hidden="true">↗</span>
+          </button>
+        </li>
+
+      </ol>
+
+      <!-- Sticky live preview panel on desktop -->
+      <aside class="archive-preview" id="archivePreview" aria-label="Selected project preview">
+        <div class="archive-preview__matte">
+          <div class="archive-preview__media" id="previewMedia">
+            <img id="previewImg" src="./assets/enhanced/nordkyst-preview.webp" alt="Nordkyst Biler Danish automotive website featuring vehicle search filters, featured car listings, Trustpilot reviews, and a trade-in contact form" width="1440" height="1080" decoding="async">
+          </div>
+          <div class="matte__bar" aria-hidden="true">
+            <span id="previewBarId">Plate 01</span>
+            <span id="previewBarCat">WordPress</span>
+          </div>
+        </div>
+        <div class="archive-preview__copy" id="previewCopy">
+          <p class="archive-preview__meta"><span id="previewNum">01</span> <span aria-hidden="true">/</span> <span id="previewCat">WordPress</span></p>
+          <h3 class="archive-preview__h" id="previewTitle">Nordkyst Biler</h3>
+          <p class="archive-preview__p" id="previewDesc">An automotive website featuring vehicle listings, custom vehicle information fields, filtering functionality, and contact forms.</p>
+          <ul class="case__tags case__tags--sm" id="previewTags" aria-label="Technologies and skills">
+            <li>WordPress</li>
+            <li>Custom Post Types</li>
+            <li>Advanced Custom Fields (ACF)</li>
+            <li>Vehicle Filtering</li>
+            <li>Responsive Web Design</li>
+          </ul>
+          <div class="archive-preview__actions">
+            <a class="btn btn--amber btn--sm" id="previewLiveLink" href="https://www.nordkystbiler.dk/" target="_blank" rel="noopener noreferrer">Visit live site <span aria-hidden="true">↗</span></a>
+            <button class="btn btn--rule btn--sm" type="button" id="previewOpenBtn">Open full plate <span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Plates grid (alternate view populated from the archive list via JS) -->
+    <div class="archive-plates" id="archivePlatesView" hidden></div>
+
+  </div>
+</section>
+
+<!-- ══════════ LEAD FLOW — INTERACTIVE PATH ══════════ -->
+<section class="band" aria-labelledby="flowH">
+  <div class="wrap flow-split">
+
+    <div class="flow-split__left">
+      <p class="kicker">How it connects</p>
+      <h2 class="h2" id="flowH">The path a lead takes once it's <em>built</em>.</h2>
+      <p class="sub">Five steps, no gaps. This is the difference between a static brochure site and a connected system that captures enquiries and follows up on its own.</p>
+      <div class="flow-progress" aria-hidden="true">
+        <span class="flow-progress__label" id="flowProgressLabel">Step 01 of 05</span>
+        <div class="flow-progress__track">
+          <div class="flow-progress__bar" id="flowProgressBar"></div>
+        </div>
+      </div>
+    </div>
+
+    <ol class="flow-rail" id="flowRail">
+      <li class="flow-step is-selected">
+        <button class="flow-step__btn" type="button" data-flow-step="1" aria-expanded="true">
+          <span class="flow-step__n">01</span>
+          <span class="flow-step__title">Entry</span>
+          <span class="flow-step__summary">Someone lands on your page</span>
+        </button>
+        <p class="flow-step__detail">Fast mobile-first WordPress pages or focused GoHighLevel landing pages built to keep visitors oriented around one clear next step.</p>
       </li>
-      <li class="step">
-        <p class="step__n">02</p>
-        <h3 class="step__h">Blueprint</h3>
-        <p class="step__p">I map the pages, funnel steps, and automations before anything gets
-          designed. You approve the plan on one page — changes here are free.</p>
-        <p class="step__meta"><span>You get</span> a written scope and timeline</p>
+      <li class="flow-step">
+        <button class="flow-step__btn" type="button" data-flow-step="2" aria-expanded="false">
+          <span class="flow-step__n">02</span>
+          <span class="flow-step__title">Capture</span>
+          <span class="flow-step__summary">Form, call, or chat, one click away</span>
+        </button>
+        <p class="flow-step__detail" hidden>Prominent call buttons, inline quote forms, booking calendars, and chat widgets placed where buying intent actually peaks.</p>
       </li>
-      <li class="step">
-        <p class="step__n">03</p>
-        <h3 class="step__h">Build</h3>
-        <p class="step__p">Built on staging so you can watch it take shape. Regular check-ins,
-          revisions folded in as we go, nothing sprung on you at the end.</p>
-        <p class="step__meta"><span>You get</span> a preview link from day one</p>
+      <li class="flow-step">
+        <button class="flow-step__btn" type="button" data-flow-step="3" aria-expanded="false">
+          <span class="flow-step__n">03</span>
+          <span class="flow-step__title">Store</span>
+          <span class="flow-step__summary">Lead drops into your CRM, tagged</span>
+        </button>
+        <p class="flow-step__detail" hidden>Every enquiry enters GoHighLevel automatically tagged by source, offer, and survey answers — assigned cleanly to a pipeline stage.</p>
       </li>
-      <li class="step">
-        <p class="step__n">04</p>
-        <h3 class="step__h">Launch &amp; handover</h3>
-        <p class="step__p">We go live, connect tracking, and test every form and workflow end to end.
-          You get a walkthrough recording so your team can run it without me.</p>
-        <p class="step__meta"><span>You get</span> training video and 30 days support</p>
+      <li class="flow-step">
+        <button class="flow-step__btn" type="button" data-flow-step="4" aria-expanded="false">
+          <span class="flow-step__n">04</span>
+          <span class="flow-step__title">Follow up</span>
+          <span class="flow-step__summary">Email and SMS sequence fires</span>
+        </button>
+        <p class="flow-step__detail" hidden>Instant acknowledgements, missed-call text-back, timed reminders, and AI-assisted workflow routing keep conversations alive.</p>
+      </li>
+      <li class="flow-step flow-step--end">
+        <button class="flow-step__btn" type="button" data-flow-step="5" aria-expanded="false">
+          <span class="flow-step__n">05</span>
+          <span class="flow-step__title">Outcome</span>
+          <span class="flow-step__summary">Booked call on your calendar</span>
+        </button>
+        <p class="flow-step__detail" hidden>Qualified prospects arrive on your schedule with full context already logged in the CRM — no scattered spreadsheets or missed replies.</p>
+      </li>
+    </ol>
+
+  </div>
+</section>
+
+<!-- ══════════ SERVICES & CAPABILITIES ══════════ -->
+<section class="band band--alt" id="services">
+  <div class="wrap">
+
+    <header class="head-block">
+      <div class="head-block__meta">
+        <p class="kicker">03 · Services &amp; Skills</p>
+      </div>
+      <div class="head-block__main">
+        <h2 class="h2">Websites, funnels, and automation built to <em>work together</em>.</h2>
+        <p class="sub">Take one piece or build the complete system. Every project starts with the same question: where are opportunities getting lost?</p>
+      </div>
+    </header>
+
+    <div class="svc-ledger">
+
+      <article class="svc-row">
+        <div class="svc-row__id">
+          <span class="svc-row__num">01</span>
+          <span class="svc-row__tag">WordPress</span>
+        </div>
+        <div class="svc-row__main">
+          <h3 class="svc-row__h">Websites built to turn visitors into enquiries.</h3>
+          <p class="svc-row__p">Fast, responsive WordPress websites crafted with Elementor, Divi, WooCommerce, and custom HTML/CSS — structured around clear messaging, UI/UX design, and strong calls to action on every device.</p>
+          <a class="svc-row__link" href="#contact">Scope a build <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="svc-row__specs">
+          <ul>
+            <li>Responsive UI/UX design, mobile-first</li>
+            <li>Speed and Core Web Vitals optimization</li>
+            <li>On-page SEO and schema markup</li>
+            <li>WooCommerce &amp; custom CSS tweaks</li>
+          </ul>
+          <svg class="svc-svg" viewBox="0 0 220 108" fill="none" aria-hidden="true">
+            <rect x=".75" y=".75" width="218.5" height="106.5" stroke="currentColor" stroke-opacity=".2"/>
+            <line x1=".75" y1="18" x2="219.25" y2="18" stroke="currentColor" stroke-opacity=".2"/>
+            <circle cx="11" cy="9.5" r="2" fill="currentColor" fill-opacity=".28"/>
+            <circle cx="19" cy="9.5" r="2" fill="currentColor" fill-opacity=".28"/>
+            <rect x="14" y="30" width="116" height="36" fill="var(--accent)" fill-opacity=".10" stroke="var(--accent)" stroke-opacity=".55"/>
+            <line x1="24" y1="43" x2="88" y2="43" stroke="var(--accent)" stroke-opacity=".85" stroke-width="1.5"/>
+            <line x1="24" y1="53" x2="108" y2="53" stroke="currentColor" stroke-opacity=".22"/>
+            <rect x="138" y="30" width="68" height="36" stroke="currentColor" stroke-opacity=".16"/>
+            <rect x="14" y="75" width="60" height="20" stroke="currentColor" stroke-opacity=".16"/>
+            <rect x="80" y="75" width="60" height="20" stroke="currentColor" stroke-opacity=".16"/>
+            <rect x="146" y="75" width="60" height="20" stroke="currentColor" stroke-opacity=".16"/>
+          </svg>
+        </div>
+      </article>
+
+      <article class="svc-row">
+        <div class="svc-row__id">
+          <span class="svc-row__num">02</span>
+          <span class="svc-row__tag">GoHighLevel</span>
+        </div>
+        <div class="svc-row__main">
+          <h3 class="svc-row__h">Funnels built around one clear goal.</h3>
+          <p class="svc-row__p">Landing pages, opt-in flows, and multi-step funnels designed to capture leads and guide them toward a conversation, appointment, or purchase.</p>
+          <a class="svc-row__link" href="#contact">Plan a funnel <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="svc-row__specs">
+          <ul>
+            <li>Offer pages, opt-ins &amp; booking flows</li>
+            <li>Calendars wired to your availability</li>
+            <li>Sub-accounts, forms &amp; surveys</li>
+            <li>Tracking so you know what converts</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="svc-row">
+        <div class="svc-row__id">
+          <span class="svc-row__num">03</span>
+          <span class="svc-row__tag">Maintenance</span>
+        </div>
+        <div class="svc-row__main">
+          <h3 class="svc-row__h">Fix and maintain the site you already have.</h3>
+          <p class="svc-row__p">Sometimes you don't need a rebuild. You need slow pages sped up, troubleshooting handled, responsive layouts repaired, and conversion leaks closed.</p>
+          <a class="svc-row__link" href="#contact">Request an audit <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="svc-row__specs">
+          <ul>
+            <li>Load-speed &amp; image overhaul</li>
+            <li>Plugin, theme &amp; CSS troubleshooting</li>
+            <li>Mobile and accessibility repairs</li>
+            <li>Prioritized conversion fix list</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="svc-row">
+        <div class="svc-row__id">
+          <span class="svc-row__num">04</span>
+          <span class="svc-row__tag">Automation &amp; AI</span>
+        </div>
+        <div class="svc-row__main">
+          <h3 class="svc-row__h">Follow-up that happens without you.</h3>
+          <p class="svc-row__p">GoHighLevel CRM workflows and AI automation that reply quickly, follow up with quiet leads, and keep your pipeline organized while you're on a job.</p>
+          <a class="svc-row__link" href="#contact">Map your workflow <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="svc-row__specs">
+          <ul>
+            <li>Email &amp; SMS nurture sequences</li>
+            <li>Pipeline stages, routing &amp; tagging</li>
+            <li>Missed-call text-back &amp; reminders</li>
+            <li>AI automation, Zapier &amp; webhooks</li>
+          </ul>
+          <svg class="svc-svg" viewBox="0 0 220 96" fill="none" aria-hidden="true">
+            <path d="M44 26 V46 H176 V64 M110 46 V64 M44 46 V64" stroke="currentColor" stroke-opacity=".28"/>
+            <rect x="10" y="6" width="68" height="20" stroke="currentColor" stroke-opacity=".28"/>
+            <text x="44" y="19" text-anchor="middle" fill="var(--text)" font-family="IBM Plex Mono, monospace" font-size="8">NEW LEAD</text>
+            <rect x="10" y="64" width="68" height="22" stroke="currentColor" stroke-opacity=".24"/>
+            <text x="44" y="78" text-anchor="middle" fill="var(--text-2)" font-family="IBM Plex Mono, monospace" font-size="8">TAG</text>
+            <rect x="86" y="64" width="48" height="22" stroke="currentColor" stroke-opacity=".24"/>
+            <text x="110" y="78" text-anchor="middle" fill="var(--text-2)" font-family="IBM Plex Mono, monospace" font-size="8">SMS</text>
+            <rect x="142" y="64" width="68" height="22" fill="var(--accent)" fill-opacity=".14" stroke="var(--accent)"/>
+            <text x="176" y="78" text-anchor="middle" fill="var(--accent)" font-family="IBM Plex Mono, monospace" font-size="8">BOOKED</text>
+          </svg>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- Integrated Capabilities Grid -->
+    <div class="caps" id="skills">
+      <div class="caps__col">
+        <h3 class="caps__h">Design &amp; build</h3>
+        <p class="caps__p">WordPress · Elementor · Divi · Beaver Builder · Oxygen · Responsive web design · UI/UX design · HTML &amp; CSS · JavaScript · WooCommerce · Git &amp; GitHub</p>
+      </div>
+      <div class="caps__col">
+        <h3 class="caps__h">Funnels &amp; CRM</h3>
+        <p class="caps__p">GoHighLevel CRM · Landing pages · Multi-step funnels · Pipelines · Calendars · Forms &amp; surveys · Snapshots · Sub-account setup</p>
+      </div>
+      <div class="caps__col">
+        <h3 class="caps__h">Automation &amp; AI</h3>
+        <p class="caps__p">Workflow automation · AI automation · Email sequences · SMS sequences · Missed-call text-back · Lead tagging &amp; routing · Zapier &amp; webhooks</p>
+      </div>
+      <div class="caps__col">
+        <h3 class="caps__h">Maintenance &amp; SEO</h3>
+        <p class="caps__p">Website maintenance · Troubleshooting · Core Web Vitals · Image optimization · Caching · On-page SEO · Schema markup · Analytics &amp; tracking</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════ PROCESS TIMELINE ══════════ -->
+<section class="band" id="process">
+  <div class="wrap">
+    <header class="head-block head-block--compact">
+      <div class="head-block__meta">
+        <p class="kicker">04 · Process</p>
+      </div>
+      <div class="head-block__main">
+        <h2 class="h2">How a project actually <em>runs</em>.</h2>
+        <p class="sub">No mystery, no radio silence. You always know what stage we're at and what I need from you next.</p>
+      </div>
+    </header>
+
+    <ol class="timeline">
+      <li class="tl-step tl-step--first">
+        <span class="tl-step__node" aria-hidden="true"></span>
+        <span class="tl-step__n">01</span>
+        <h3 class="tl-step__h">Discovery call</h3>
+        <p class="tl-step__p">Thirty minutes on what your business sells, who buys it, and what one new customer is worth. That decides how much site you actually need.</p>
+        <p class="tl-step__meta"><span>You bring</span> goals &amp; any existing assets</p>
+      </li>
+      <li class="tl-step">
+        <span class="tl-step__node" aria-hidden="true"></span>
+        <span class="tl-step__n">02</span>
+        <h3 class="tl-step__h">Blueprint</h3>
+        <p class="tl-step__p">I map the pages, funnel steps, and automations before anything gets designed. You approve the plan on one page — changes here are free.</p>
+        <p class="tl-step__meta"><span>You get</span> a written scope &amp; timeline</p>
+      </li>
+      <li class="tl-step">
+        <span class="tl-step__node" aria-hidden="true"></span>
+        <span class="tl-step__n">03</span>
+        <h3 class="tl-step__h">Build</h3>
+        <p class="tl-step__p">Built on staging so you can watch it take shape. Regular check-ins, revisions folded in as we go, nothing sprung on you at the end.</p>
+        <p class="tl-step__meta"><span>You get</span> a preview link from day one</p>
+      </li>
+      <li class="tl-step">
+        <span class="tl-step__node" aria-hidden="true"></span>
+        <span class="tl-step__n">04</span>
+        <h3 class="tl-step__h">Launch &amp; handover</h3>
+        <p class="tl-step__p">We go live, connect tracking, and test every form and workflow end to end. You get a walkthrough recording so your team can run it without me.</p>
+        <p class="tl-step__meta"><span>You get</span> training video &amp; 30 days support</p>
       </li>
     </ol>
   </div>
 </section>
 
-<!-- ══════════ WORK ══════════ -->
-<section class="band" id="work">
+<!-- ══════════ ABOUT MONOGRAPH ══════════ -->
+<section class="band band--alt" id="about">
   <div class="wrap">
-    <header class="sec sec--row">
-      <div>
-        <p class="eyebrow">Selected work</p>
-        <h2 class="sec__h">Websites, funnels, and systems built for real businesses.</h2>
+
+    <header class="head-block head-block--compact">
+      <div class="head-block__meta">
+        <p class="kicker">05 · About</p>
       </div>
-      <p class="sec__sub">A selection of websites, landing pages, funnels, and marketing systems I've built across different industries.</p>
+      <div class="head-block__main">
+        <blockquote class="about-quote">
+          “What happens <em>after</em> someone fills in the form — that's where the money either shows up or quietly disappears.”
+        </blockquote>
+      </div>
     </header>
 
-    <div class="filters" role="group" aria-label="Filter work">
-      <button class="chip is-on" type="button" data-filter="all" aria-pressed="true">All</button>
-      <button class="chip" type="button" data-filter="wordpress" aria-pressed="false">WordPress</button>
-      <button class="chip" type="button" data-filter="funnel" aria-pressed="false">Funnels</button>
-      <button class="chip" type="button" data-filter="automation" aria-pressed="false">Automation</button>
-    </div>
-
-    <!-- Pressing a chip repaints the grid silently. main.js writes the
-         surviving count here so the change is announced. -->
-    <p class="sr" id="workCount" role="status" aria-live="polite"></p>
-
-    <div class="gallery" id="workGrid">
-
-      <article class="shot" data-cat="wordpress">
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-01.webp" alt="Homepage for a Jacksonville roofing company with a free inspection call to action" width="800" height="600" loading="lazy" decoding="async">
+    <div class="about-grid">
+      <figure class="about__media">
+        <div class="matte matte--portrait">
+          <div class="about__frame" data-fallback-title="Reynald Rubias" data-fallback-meta="Surigao City, Philippines">
+            <img src="./assets/enhanced/reynald.webp" alt="Portrait of Reynald Rubias, Web Designer, Developer, and GoHighLevel Specialist" width="1080" height="1350" loading="lazy" decoding="async">
           </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">Jacksonville roofing contractor</h3>
-            <p class="shot__p">A conversion-focused website for a storm-damage roofing company, with a free inspection offer and click-to-call experience designed for every device.</p>
+          <div class="matte__bar" aria-hidden="true">
+            <span>Reynald Rubias</span>
+            <span>PH · UTC+8</span>
           </div>
         </div>
-      </article>
+      </figure>
 
-      <article class="shot" data-cat="funnel">
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-02.webp" alt="Landing page offering a 24/7 lead capture system for local businesses" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Funnel</p>
-            <h3 class="shot__h">24/7 lead machine</h3>
-            <p class="shot__p">A focused opt-in funnel with a product walkthrough and booking calendar connected to the CRM.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot" data-cat="wordpress">
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-03.webp" alt="Dark high-contrast website for the Peak Performance fitness brand" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">Peak Performance</h3>
-            <p class="shot__p">A high-contrast fitness brand website featuring product collections, featured stacks, and product filtering.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot" data-cat="wordpress">
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-04.webp" alt="Website for Mortgage Brokers Co. with booking and rate calculator navigation" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">Mortgage Brokers Co.</h3>
-            <p class="shot__p">A business-focused website with rate calculators and appointment booking positioned prominently to help prospects take the next step.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot" data-cat="wordpress">
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-05.webp" alt="The Senior Source website serving families in the Permian Basin" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">The Senior Source</h3>
-            <p class="shot__p">A senior-care directory serving families in the Permian Basin, designed around clear navigation, warm visuals, and high readability.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot" data-cat="funnel">
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-06.webp" alt="AZ Hair Port barbershop landing page with a bold headline and booking button" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Funnel</p>
-            <h3 class="shot__h">AZ Hair Port barbershop</h3>
-            <p class="shot__p">A focused landing page built around one goal: getting more appointments on the calendar.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="wordpress" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-10.webp" alt="American HVAC website with an emergency service banner" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">American HVAC</h3>
-            <p class="shot__p">Emergency-service banner and same-day booking for AC and heating failures.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="wordpress" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-11.webp" alt="Metro Plumbers website with a 24/7 emergency call to action" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">Metro Plumbers</h3>
-            <p class="shot__p">Built to convert at 2am — the phone number is the loudest thing on the page.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="wordpress" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-12.webp" alt="Asbestos Removal Melbourne website with an inline quote request form" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">WordPress</p>
-            <h3 class="shot__h">Asbestos Removal Melbourne</h3>
-            <p class="shot__p">Licensed-trade site with the quote form embedded in the hero, not buried on a contact page.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="funnel" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-13.webp" alt="Lead magnet page offering a free senior services guide for Permian Basin families" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Funnel</p>
-            <h3 class="shot__h">Senior services guide</h3>
-            <p class="shot__p">Lead magnet funnel — download the guide, enter the nurture sequence automatically.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="funnel" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-14.webp" alt="Skull SEO agency landing page headlined Dominate Google, Generate More Leads" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Funnel</p>
-            <h3 class="shot__h">Skull SEO</h3>
-            <p class="shot__p">Agency offer page with a free SEO audit as the entry point to the pipeline.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-18.webp" alt="GoHighLevel workflow canvas for a hot lead alert system" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">Hot lead alert system</h3>
-            <p class="shot__p">Tags a lead as priority and pings the owner instantly. Speed to lead is the whole game.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-15.webp" alt="GoHighLevel workflow canvas for a 72 hour reactivation campaign" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">72-hour reactivation</h3>
-            <p class="shot__p">Wakes up a cold list on a timed sequence. Revenue from contacts you already paid for.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-17.webp" alt="GoHighLevel workflow canvas for a lead segmentation engine" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">Segmentation engine</h3>
-            <p class="shot__p">Sorts contacts by behavior so nobody gets a message meant for someone else.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-09.webp" alt="GoHighLevel workflow canvas for an engagement tracker automation" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">Engagement tracker</h3>
-            <p class="shot__p">Watches for email and SMS replies, then branches the follow-up accordingly.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-16.webp" alt="GoHighLevel workflow canvas for a multiple engagement detector" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">Multi-signal engagement detector</h3>
-            <p class="shot__p">Catches replies, clicks, and opens across channels and scores the lead on the way through.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-07.webp" alt="GoHighLevel workflow canvas for a credit card recommendation task assignment" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">Task assignment routing</h3>
-            <p class="shot__p">Survey answers route the lead to the right offer and assign the task to the right person.</p>
-          </div>
-        </div>
-      </article>
-
-      <article class="shot is-more" data-cat="automation" hidden>
-        <div class="shot__body">
-          <div class="shot__frame">
-            <span class="shot__chrome" aria-hidden="true"><i></i><i></i><i></i></span>
-            <img src="assets/img/work-08.webp" alt="GoHighLevel workflow canvas for a funnel submission tagging automation" width="800" height="600" loading="lazy" decoding="async">
-          </div>
-          <div class="shot__meta">
-            <p class="shot__tag">Automation</p>
-            <h3 class="shot__h">Funnel submission tagging</h3>
-            <p class="shot__p">Every form and survey submission lands in the CRM already tagged and stage-assigned.</p>
-          </div>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="gallery__more">
-      <button class="btn btn--ghost" type="button" id="moreBtn" aria-expanded="false" aria-controls="workGrid">Show all projects</button>
-    </div>
-  </div>
-</section>
-
-<!-- ══════════ SKILLS ══════════ -->
-<section class="band" id="skills">
-  <div class="wrap">
-    <header class="sec">
-      <p class="eyebrow">Capabilities</p>
-      <h2 class="sec__h">The skills behind the system.</h2>
-      <p class="sec__sub">The tools and technical capabilities I use to build websites, funnels, CRM systems, 
-           and automations that work together.</p>
-    </header>
-
-    <div class="matrix">
-      <div class="matrix__row">
-        <h3 class="matrix__h">Design &amp; build</h3>
-        <ul class="tags">
-          <li>Responsive design</li><li>Elementor</li><li>Divi</li><li>Beaver Builder</li>
-          <li>Oxygen</li><li>Custom HTML / CSS</li><li>JavaScript</li><li>WooCommerce</li>
-        </ul>
-      </div>
-      <div class="matrix__row">
-        <h3 class="matrix__h">Funnels &amp; CRM</h3>
-        <ul class="tags">
-          <li>GoHighLevel funnels</li><li>Landing pages</li><li>Pipelines</li><li>Calendars</li>
-          <li>Forms &amp; surveys</li><li>Snapshots</li><li>Sub-account setup</li>
-        </ul>
-      </div>
-      <div class="matrix__row">
-        <h3 class="matrix__h">Automation</h3>
-        <ul class="tags">
-          <li>Workflow builder</li><li>Email sequences</li><li>SMS sequences</li>
-          <li>Missed-call text-back</li><li>Lead tagging</li><li>Zapier / webhooks</li>
-        </ul>
-      </div>
-      <div class="matrix__row">
-        <h3 class="matrix__h">Performance &amp; SEO</h3>
-        <ul class="tags">
-          <li>Core Web Vitals</li><li>Image optimization</li><li>Caching</li>
-          <li>On-page SEO</li><li>Schema markup</li><li>Analytics &amp; tracking</li>
-        </ul>
+      <div class="about__copy">
+        <h2 class="about__h">Hi, I'm <em>Reynald</em>.</h2>
+        <p class="about__lead">I've spent four years building websites and marketing systems for business owners who don't have time to babysit them.</p>
+        <p>I started in WordPress, which taught me how to build something people actually enjoy using. Then I moved into GoHighLevel and learned the part most designers skip: funnels, CRM, workflows, and automated follow-up.</p>
+        <p>These days I work across both. A roofing company in Jacksonville, a mortgage brokerage, a senior care service in West Texas, a barbershop — different industries, same underlying problem. Leads come in and nobody catches them fast enough.</p>
+        <p>I'm straightforward to work with: I explain things in plain language, I tell you when something isn't worth building, and I hand over systems you can run yourself rather than ones that keep you dependent on me.</p>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ══════════ ABOUT ══════════ -->
-<section class="band" id="about">
-  <div class="wrap about">
-
-    <!-- Intro: title only. The lead moved into the copy column so the
-         photo's top edge aligns with the first line of prose. When the
-         lead lived here it ran to a narrow measure, leaving the whole
-         right half of the row empty under it — an L-shaped hole that
-         pushed the portrait south of the text it sat beside. -->
-    <header class="about__head">
-      <p class="eyebrow">About</p>
-      <h2 class="about__h">Hi, I'm <span class="about__name">Reynald</span>.</h2>
-    </header>
-
-    <figure class="about__media">
-      <img src="assets/img/reynald.webp" alt="Reynald Rubias" width="720" height="900" loading="lazy" decoding="async">
-      <figcaption class="about__stamp">Surigao City, Philippines</figcaption>
-    </figure>
-
-    <div class="about__copy">
-      <p class="about__lead">I've spent four years building websites and marketing systems for
-        business owners who don't have time to babysit them.</p>
-
-      <p>I started in WordPress, which taught me how to build something people actually enjoy using.
-        Then I moved into GoHighLevel and learned the part most designers skip: what happens
-        <em class="i">after</em> someone fills in the form. Funnels, CRM, workflows, follow-up.
-        That's where the money either shows up or quietly disappears.</p>
-
-      <p>These days I work across both. A roofing company in Jacksonville, a mortgage brokerage, a
-        senior care service in West Texas, a barbershop — different industries, same underlying
-        problem. Leads come in and nobody catches them fast enough.</p>
-
-      <p>I'm straightforward to work with: I explain things in plain language, I tell you when
-        something isn't worth building, and I hand over systems you can run yourself rather than
-        ones that keep you dependent on me.</p>
-    </div>
-
-    <!-- Out of the copy column on purpose. Four label/value pairs stacked in
-         a 36rem measure made a long thin ladder under the prose; across the
-         full width they read as a spec strip closing the section. -->
     <dl class="facts">
       <div><dt>Based in</dt><dd>Surigao City, Philippines</dd></div>
       <div><dt>Working hours</dt><dd>Overlaps US Eastern &amp; Central</dd></div>
@@ -731,13 +1000,13 @@ Where are opportunities getting lost?</p>
 
 <section class="band" id="testimonials">
   <div class="wrap">
-    <header class="sec">
-      <p class="eyebrow">Client feedback</p>
-      <h2 class="sec__h">What it's like to work together</h2>
+    <header class="head-block head-block--compact">
+      <div class="head-block__meta"><p class="kicker">Client feedback</p></div>
+      <div class="head-block__main"><h2 class="h2">What it's like to <em>work together</em></h2></div>
     </header>
     <div class="quotes">
       <figure class="quote">
-        <blockquote><p>Replace with a real client quote. The most persuasive ones name the problem before, and the specific result after.</p></blockquote>
+        <blockquote><p>Replace with a real client quote.</p></blockquote>
         <figcaption><span class="quote__who">Client name</span><span class="quote__role">Role, Company</span></figcaption>
       </figure>
       <figure class="quote">
@@ -758,104 +1027,84 @@ Where are opportunities getting lost?</p>
   <div class="wrap faq">
 
     <div class="faq__intro">
-      <p class="eyebrow">Questions</p>
-      <h2 class="sec__h">Before you get in touch</h2>
-      <p class="sec__sub">Still unsure about something? Ask me directly — I'd rather answer than have
-        you guess.</p>
-      <a class="btn btn--ghost btn--sm" href="#contact">Ask a question</a>
+      <p class="kicker">06 · Questions</p>
+      <h2 class="h2">Before you get in <em>touch</em>.</h2>
+      <p class="sub">Still unsure about something? Ask me directly — I'd rather answer than have you guess.</p>
+      <a class="btn btn--rule btn--sm" href="#contact">Ask a question</a>
     </div>
 
     <div class="faq__list">
       <details class="qa">
-        <summary>What do you need from me to get started?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>A short call and whatever you already have — logo, photos, current
-          site login, a rough idea of what you sell. If you don't have those, that's fine; the
-          blueprint stage sorts it out. I never need everything up front to begin.</p></div>
+        <summary><span class="qa__n">01</span><span>What do you need from me to get started?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>A short call and whatever you already have — logo, photos, current site login, a rough idea of what you sell. If you don't have those, that's fine; the blueprint stage sorts it out. I never need everything up front to begin.</p></div>
       </details>
 
       <details class="qa">
-        <summary>How long does a project take?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>A focused landing page or funnel is usually a matter of days. A full
-          WordPress site with content and automations takes longer, and I give you a firm date at the
-          blueprint stage rather than a guess on the first call.</p></div>
+        <summary><span class="qa__n">02</span><span>How long does a project take?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>A focused landing page or funnel is usually a matter of days. A full WordPress site with content and automations takes longer, and I give you a firm date at the blueprint stage rather than a guess on the first call.</p></div>
       </details>
 
       <details class="qa">
-        <summary>WordPress or GoHighLevel — which do I need?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>WordPress if you need content, blogging, ecommerce, or full control
-          of your own site. GoHighLevel if the priority is capturing leads and following up
-          automatically. Plenty of businesses run both: WordPress as the public site, GoHighLevel
-          handling the funnels and CRM behind it. I'll tell you which on the call.</p></div>
+        <summary><span class="qa__n">03</span><span>WordPress or GoHighLevel — which do I need?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>WordPress if you need content, blogging, ecommerce, or full control of your own site. GoHighLevel if the priority is capturing leads and following up automatically. Plenty of businesses run both: WordPress as the public site, GoHighLevel handling the funnels and CRM behind it. I'll tell you which on the call.</p></div>
       </details>
 
       <details class="qa">
-        <summary>Do you work with agencies?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>Yes, including white-label. I can work inside your GoHighLevel
-          agency account, build to your client's brand, and stay invisible to the end customer.
-          Happy to join client calls or stay entirely behind the scenes — your call.</p></div>
+        <summary><span class="qa__n">04</span><span>Do you work with agencies?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>Yes, including white-label. I can work inside your GoHighLevel agency account, build to your client's brand, and stay invisible to the end customer. Happy to join client calls or stay entirely behind the scenes — your call.</p></div>
       </details>
 
       <details class="qa">
-        <summary>What does it cost?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>Priced per project, not per hour, so you know the number before
-          anything starts. Scope drives it: page count, funnel complexity, and how much automation
-          sits behind it. You'll get a written quote after the discovery call, and it doesn't move
-          unless you change the scope.</p></div>
+        <summary><span class="qa__n">05</span><span>What does it cost?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>Priced per project, not per hour, so you know the number before anything starts. Scope drives it: page count, funnel complexity, and how much automation sits behind it. You'll get a written quote after the discovery call, and it doesn't move unless you change the scope.</p></div>
       </details>
 
       <details class="qa">
-        <summary>What happens after launch?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>You get a walkthrough recording, the documentation, and every login.
-          Thirty days of support is included for anything that breaks or needs adjusting. After that
-          we can arrange ongoing care, or you run it yourself — both are fine by me.</p></div>
+        <summary><span class="qa__n">06</span><span>What happens after launch?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>You get a walkthrough recording, the documentation, and every login. Thirty days of support is included for anything that breaks or needs adjusting. After that we can arrange ongoing care, or you run it yourself — both are fine by me.</p></div>
       </details>
 
       <details class="qa">
-        <summary>Can you fix or improve my existing site?<span class="qa__x" aria-hidden="true"></span></summary>
-        <div class="qa__body"><p>Often that's the better spend. I'll audit what you have and send a
-          prioritized fix list — speed, mobile, forms, structure — and tell you honestly whether
-          repairing beats rebuilding. Sometimes it doesn't, and I'll say so.</p></div>
+        <summary><span class="qa__n">07</span><span>Can you fix or improve my existing site?</span><span class="qa__x" aria-hidden="true"></span></summary>
+        <div class="qa__body"><p>Often that's the better spend. I'll audit what you have and send a prioritized fix list — speed, mobile, forms, structure — and tell you honestly whether repairing beats rebuilding. Sometimes it doesn't, and I'll say so.</p></div>
       </details>
     </div>
 
   </div>
 </section>
 
-<!-- ══════════ CLOSING CTA ══════════
-     Sits above the form on purpose. It used to sit below it, which meant
-     its "Start a project" button scrolled the visitor back UP past a form
-     they had already walked past — the one backwards link on the page.
-     Here the close leads straight into the form, and the form is the last
-     thing before the footer. -->
-<section class="cta">
+<!-- ══════════ CLOSING INVITATION ══════════ -->
+<section class="invite">
   <div class="wrap">
-    <div class="cta__panel">
-      <span class="cta__glow" aria-hidden="true"></span>
-      <p class="eyebrow">The cost of waiting</p>
-      <h2 class="cta__h">Every week without a working follow-up system is leads you already paid
-        for, walking away.</h2>
-      <p class="cta__sub">One call. Thirty minutes. You'll leave knowing exactly what to fix first —
-        whether or not you hire me.</p>
-      <div class="cta__row">
-        <a class="btn btn--light" href="#contact">Start a project<span class="btn__arrow" aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="https://wa.me/639104242099" target="_blank" rel="noopener">Message on WhatsApp</a>
+    <p class="kicker">The cost of waiting</p>
+    <h2 class="invite__h">Every week without a working follow-up system is leads you already paid for, <em>walking away</em>.</h2>
+    <div class="invite__bar">
+      <p class="invite__sub">One call. Thirty minutes. You'll leave knowing exactly what to fix first — whether or not you hire me.</p>
+      <div class="invite__acts">
+        <a class="btn btn--amber" href="#contact">Start a project <span class="btn__arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--rule" href="https://wa.me/639104242099" target="_blank" rel="noopener">Message on WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ══════════ CONTACT ══════════ -->
-<section class="band" id="contact">
+<!-- ══════════ CONTACT STUDIO ══════════ -->
+<section class="band band--alt" id="contact">
   <div class="wrap contact">
 
     <div class="contact__aside">
-      <p class="eyebrow">Contact</p>
-      <h2 class="sec__h">Tell me what's not working.</h2>
-      <p class="sec__sub">Send a few lines about your business and what you're trying to fix. I read
-        every message myself and reply within one business day.</p>
+      <p class="kicker">07 · Contact</p>
+      <h2 class="h2">Tell me what's not <em>working</em>.</h2>
+      <p class="sub">Send a few lines about your business and what you're trying to fix. I read every message myself and reply within one business day.</p>
 
       <ul class="channels">
-        <li><span>Email</span><a href="mailto:reynald.rubias@gmail.com">reynald.rubias@gmail.com</a></li>
+        <li>
+          <span>Email</span>
+          <div class="channels__pair">
+            <a href="mailto:reynald.rubias@gmail.com">reynald.rubias@gmail.com</a>
+            <button class="copy-btn" type="button" data-copy="reynald.rubias@gmail.com" aria-label="Copy email address">Copy</button>
+          </div>
+        </li>
         <li><span>WhatsApp</span><a href="https://wa.me/639104242099" target="_blank" rel="noopener">+63 910 424 2099</a></li>
         <li><span>Telegram</span><a href="https://t.me/Reynald1991" target="_blank" rel="noopener">@Reynald1991</a></li>
         <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/reynald-rubias/" target="_blank" rel="noopener">reynald-rubias</a></li>
@@ -863,20 +1112,11 @@ Where are opportunities getting lost?</p>
       </ul>
     </div>
 
-    <!-- Submissions are emailed to reynald.rubias@gmail.com by FormSubmit,
-         which needs no account — the address in the action IS the config.
-         IMPORTANT: the very first submission triggers a one-time confirmation
-         email from FormSubmit. Click the link in it once and the form is live
-         forever after. Until you do, nothing is delivered.
-
-         After activating, swap the address for the hashed endpoint they email
-         you (https://formsubmit.co/<hash>) so the raw address isn't sitting
-         in the page source for scrapers. Everything else keeps working.
-
-         With JS on, main.js posts this in the background and shows an inline
-         confirmation. With JS off, the browser posts natively and FormSubmit
-         redirects to the _next URL below. Both paths reach the same inbox. -->
-    <form class="form panel" id="contactForm" method="post"
+    <!-- Submissions are emailed to reynald.rubias@gmail.com by FormSubmit.
+         With JS on, main.js posts to /ajax/ and confirms inline.
+         With JS off (or on network failure), the browser posts natively
+         and FormSubmit redirects to _next (thanks.html). -->
+    <form class="form" id="contactForm" method="post"
           action="https://formsubmit.co/reynald.rubias@gmail.com">
 
       <input type="hidden" name="_subject" value="New project enquiry — reynaldrubias.xo.je">
@@ -927,20 +1167,10 @@ Where are opportunities getting lost?</p>
       </p>
 
       <div class="form__foot">
-        <button class="btn btn--light" type="submit">Send enquiry<span class="btn__arrow" aria-hidden="true">→</span></button>
-        <p class="form__note">Or email me directly at
-          <a href="mailto:reynald.rubias@gmail.com">reynald.rubias@gmail.com</a></p>
+        <button class="btn btn--amber" type="submit">Send enquiry <span class="btn__arrow" aria-hidden="true">→</span></button>
+        <p class="form__note">Or email me directly at <a href="mailto:reynald.rubias@gmail.com">reynald.rubias@gmail.com</a></p>
       </div>
 
-      <!-- Two elements, one message. The visible line collapses to nothing
-           when idle (:empty{display:none}) so it never leaves a gap under
-           the form. But display:none also drops a node out of the
-           accessibility tree, and a live region announced only the moment
-           it enters the tree — which is exactly what a validation error or
-           "Sending…" does on first submit — is unreliable in NVDA/JAWS. So
-           the announcing is done by the always-present visually-hidden
-           region below; it is in the tree from load and only ever changes
-           text, which is the one thing screen readers reliably catch. -->
       <p class="form__status" id="formStatus"></p>
       <span class="sr" id="formLive" role="status" aria-live="polite"></span>
     </form>
@@ -950,62 +1180,87 @@ Where are opportunities getting lost?</p>
 
 </main>
 
-<!-- ══════════ FOOTER ══════════ -->
-<footer class="foot">
-  <div class="wrap foot__in">
-
-    <div class="foot__brand">
-      <a class="mark" href="#top" aria-label="Reynald Rubias, home">
-        <span class="mark__glyph" aria-hidden="true">R</span>
-        <span class="mark__name">Reynald&nbsp;Rubias</span>
-      </a>
-      <p class="foot__blurb">WordPress &amp; GoHighLevel specialist building websites, funnels, and
-        automations for businesses that want their pipeline handled.</p>
-      <!-- The footer is where someone lands after reading everything and
-           deciding. Without a way to act, the column was three lines of
-           text over a large patch of nothing. -->
-      <a class="btn btn--ghost btn--sm" href="#contact">Start a project</a>
+<!-- ══════════ PROJECT LIGHTBOX INSPECTOR ══════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <div class="lightbox__backdrop" data-lb-close></div>
+  <div class="lightbox__panel" role="document">
+    <div class="lightbox__top">
+      <p class="lightbox__meta"><span id="lbIdx">01</span> / <span id="lbTotal">21</span> <span aria-hidden="true">·</span> <span id="lbCat">WordPress</span></p>
+      <div class="lightbox__controls">
+        <button class="lightbox__btn" type="button" id="lbPrev" aria-label="Previous project">←</button>
+        <button class="lightbox__btn" type="button" id="lbNext" aria-label="Next project">→</button>
+        <button class="lightbox__btn" type="button" data-lb-close aria-label="Close project viewer">Close ×</button>
+      </div>
     </div>
-
-    <nav class="foot__col" aria-label="Sections">
-      <h2 class="foot__h">Explore</h2>
-      <ul class="foot__links">
-        <li><a href="#services">Services</a></li>
-        <li><a href="#process">Process</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#faq">FAQ</a></li>
-      </ul>
-    </nav>
-
-    <nav class="foot__col" aria-label="Elsewhere">
-      <h2 class="foot__h">Elsewhere</h2>
-      <ul class="foot__links">
-        <li><a href="https://www.linkedin.com/in/reynald-rubias/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://www.facebook.com/reinzskiie/" target="_blank" rel="noopener">Facebook</a></li>
-        <li><a href="https://wa.me/639104242099" target="_blank" rel="noopener">WhatsApp</a></li>
-        <li><a href="https://t.me/Reynald1991" target="_blank" rel="noopener">Telegram</a></li>
-      </ul>
-    </nav>
-
-    <div class="foot__col">
-      <h2 class="foot__h">Get in touch</h2>
-      <ul class="foot__links">
-        <li><a class="foot__wrap-any" href="mailto:reynald.rubias@gmail.com">reynald.rubias@gmail.com</a></li>
-        <li><a href="tel:+639104242099">+63 910 424 2099</a></li>
-      </ul>
-      <p class="foot__plain">Surigao City, Philippines<br>Working hours overlap US Eastern &amp; Central</p>
+    <div class="lightbox__media" id="lbMedia">
+      <img id="lbImg" src="" alt="" width="800" height="600" decoding="async">
     </div>
-
+    <div class="lightbox__copy">
+      <p class="lightbox__hint" id="lbScrollHint" hidden>Scroll inside the preview to inspect the full page</p>
+      <div class="lightbox__head-row">
+        <h3 class="lightbox__h" id="lbTitle"></h3>
+        <a class="btn btn--amber btn--sm" id="lbLiveLink" href="#" target="_blank" rel="noopener noreferrer" hidden>Visit live site <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="lightbox__p" id="lbDesc"></p>
+      <ul class="case__tags case__tags--sm" id="lbTags" aria-label="Technologies and skills" hidden></ul>
+    </div>
   </div>
+</div>
 
-  <div class="wrap foot__bar">
-    <p>&copy; <span id="yr">2026</span> Reynald Rubias. All rights reserved.</p>
-    <a class="foot__top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+<!-- ══════════ FOOTER COLOPHON ══════════ -->
+<footer class="foot">
+  <div class="wrap">
+
+    <div class="foot__lead">
+      <a class="foot__sig" href="#top" aria-label="Reynald Rubias, back to top">Reynald <em>Rubias</em></a>
+      <a class="btn btn--rule btn--sm" href="#contact">Start a project <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="foot__grid">
+      <div class="foot__col foot__col--bio">
+        <p class="foot__blurb">Web Designer, Developer &amp; GoHighLevel Specialist building WordPress websites, funnels, and automations for businesses that want their pipeline handled.</p>
+      </div>
+
+      <nav class="foot__col" aria-label="Sections">
+        <h2 class="foot__h">Explore</h2>
+        <ul class="foot__links">
+          <li><a href="#work">Selected work</a></li>
+          <li><a href="#archive">Full archive</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="foot__col" aria-label="Elsewhere">
+        <h2 class="foot__h">Elsewhere</h2>
+        <ul class="foot__links">
+          <li><a href="https://www.linkedin.com/in/reynald-rubias/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/reinzskiie/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://wa.me/639104242099" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://t.me/Reynald1991" target="_blank" rel="noopener">Telegram</a></li>
+        </ul>
+      </nav>
+
+      <div class="foot__col">
+        <h2 class="foot__h">Direct</h2>
+        <ul class="foot__links">
+          <li><a class="foot__wrap-any" href="mailto:reynald.rubias@gmail.com">reynald.rubias@gmail.com</a></li>
+          <li><a href="tel:+639104242099">+63 910 424 2099</a></li>
+        </ul>
+        <p class="foot__plain">Surigao City, Philippines<br>US Eastern &amp; Central overlap</p>
+      </div>
+    </div>
+
+    <div class="foot__bar">
+      <p>&copy; <span id="yr">2026</span> Reynald Rubias. All rights reserved.</p>
+      <a class="foot__top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=13" defer></script>
+<script src="assets/js/main.js?v=20" defer></script>
 </body>
 </html>
